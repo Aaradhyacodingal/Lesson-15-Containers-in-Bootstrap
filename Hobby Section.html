@@ -1,0 +1,76 @@
+<html>
+    <head>
+        <title>My Hobby Section</title>
+        <link rel="stylesheet" href=
+
+"https://maxcdn.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css">
+
+<script src=
+
+"https://maxcdn.bootstrapcdn.com/bootstrap/4.3.1/js/bootstrap.min.js">
+
+</script>
+   <style>
+        /* Custom styling for hobby cards */
+        .hobby-card {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            border-radius: 10px;
+            overflow: hidden;
+            background-color: rgb(228, 242, 204);
+        }
+        .hobby-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+        }
+        .hobby-img {
+            height: 200px;
+            object-fit: cover;
+        }
+        .hobby-title {
+            font-weight: bold;
+            font-size: 1.2rem;
+        }
+    </style>
+</head>
+<body>
+
+<!-- Hobby Section -->
+<section class="py-5 bg-light">
+    <div class="container">
+        <h2 class="text-center mb-5">My Hobbies</h2>
+        <div class="row">
+            <!-- Hobby 1 -->
+            <div class="col-md-4 mb-4">
+                <div class="card hobby-card">
+                    <img src="Sing.avif" class="card-img-top hobby-img" alt="Singing">
+                    <div class="card-body text-center">
+                        <h5 class="hobby-title">Singing</h5>
+                        <p class="card-text">I enjoy singing in my free time, exploring different genres and improving my vocal skills.</p>
+                    </div>
+                </div>
+            </div>
+            <!-- Hobby 2 -->
+            <div class="col-md-4 mb-4">
+                <div class="card hobby-card">
+                    <img src="Painting.jpg" class="card-img-top hobby-img" alt="Painting">
+                    <div class="card-body text-center">
+                        <h5 class="hobby-title">Painting</h5>
+                        <p class="card-text">I love expressing creativity through colors and brush strokes on canvas.</p>
+                    </div>
+                </div>
+            </div>
+            <!-- Hobby 3 -->
+            <div class="col-md-4 mb-4">
+                <div class="card hobby-card">
+                    <img src="Dancing.avif" class="card-img-top hobby-img" alt="Photography">
+                    <div class="card-body text-center">
+                        <h5 class="hobby-title">Dancing</h5>
+                        <p class="card-text">Capturing moments and telling stories through my camera lens is my passion.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+    </head>
+</html>
